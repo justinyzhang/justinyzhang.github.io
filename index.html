@@ -277,14 +277,6 @@
       background: var(--border-light);
     }
 
-    /* ── Research Interests ── */
-    .fields {
-      font-family: var(--serif);
-      font-size: 17px;
-      color: var(--text-mid);
-      line-height: 1.7;
-    }
-
     /* ── Papers ── */
     .paper { margin-bottom: 24px; }
     .paper-title {
@@ -340,30 +332,17 @@
     }
     .abstract-text p { margin: 0; }
 
-    .tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 7px;
-      margin-top: 16px;
-    }
-    .tag {
-      font-size: 12px;
-      font-weight: 500;
-      color: var(--text-light);
-      background: var(--bg-subtle);
-      border: 1px solid var(--border-light);
-      border-radius: 999px;
-      padding: 3px 11px;
-      white-space: nowrap;
-      transition: color 0.15s, border-color 0.15s;
-    }
-    .tag:hover { color: var(--accent); border-color: var(--accent); }
-    .jel {
+
+    .wip-head {
       font-size: 12.5px;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
       color: var(--text-light);
-      margin-top: 12px;
-      letter-spacing: 0.01em;
+      margin: 30px 0 12px;
     }
+    .paper.wip { margin-bottom: 12px; }
+    .paper.wip .paper-title { font-size: 17px; font-weight: 400; color: var(--text-mid); }
 
     /* ── List rows ── */
     .row { margin-bottom: 16px; }
@@ -378,14 +357,6 @@
       margin-top: 2px;
     }
 
-    /* ── Misc ── */
-    .misc {
-      font-family: var(--serif);
-      font-size: 16px;
-      color: var(--text-secondary);
-      line-height: 1.9;
-    }
-    .misc b { font-weight: 500; color: var(--text-mid); }
 
     /* ── Footer ── */
     footer {
@@ -417,7 +388,7 @@
       .photo { width: 130px; min-width: 130px; height: 165px; }
       header { padding-top: 40px; }
       .header-info h1 { font-size: 29px; }
-      .bio, .fields { font-size: 16px; }
+      .bio { font-size: 16px; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -434,11 +405,8 @@
       <a class="brand" href="#top" onclick="scrollTop(event)">Yaotian (Justin) Zhang</a>
       <nav class="nav" aria-label="Section navigation">
         <a href="#about">About</a>
-        <a href="#research">Interests</a>
         <a href="#papers">Research</a>
         <a href="#education">Education</a>
-        <a href="#experience">Experience</a>
-        <a href="#awards">Awards</a>
       </nav>
       <button class="theme-toggle" id="themeToggle" type="button"
               aria-label="Toggle dark mode" title="Toggle dark mode">🌙</button>
@@ -484,37 +452,15 @@
       and location choices, with a focus on how admission policies change the opportunities of
       disadvantaged students and the spatial allocation of talent. Current projects examine
       place-based college admission in China and the role of school environments in later
-      migration decisions in the United States, combining quasi-experimental designs with
+      migration decisions in the United States, using quasi-experimental designs and developing
       structural models of college and location choice.
     </p>
-    <p class="bio">
-      I received an MA in Economics, Data, and Policy from Central European University and a BA in Economics from the University of Macau.
+    <p class="bio" style="margin-top:14px">
+      <b style="font-weight:500">Fields:</b>
+      Labor Economics &middot; Public Economics &middot; Urban Economics &middot; Economics of Education
     </p>
   </section>
 
-  <!-- ════ RESEARCH INTERESTS ════ -->
-  <section id="research" class="reveal">
-    <div class="section-head"><h2>Research Interests</h2><span class="line"></span></div>
-    <p class="fields">
-      <b style="font-weight:500">Fields:</b>
-      Labor Economics &middot;
-      Public Economics &middot;
-      Urban Economics &middot;
-      Economics of Education
-    </p>
-    <p class="fields" style="margin-top:10px">
-      <b style="font-weight:500">Topics:</b>
-      College admission and place-based policy &middot;
-      Migration and location choice &middot;
-      Spatial allocation of human capital
-    </p>
-    <p class="fields" style="margin-top:10px">
-      <b style="font-weight:500">Methods:</b>
-      Quasi-experimental designs &middot;
-      Spatial econometrics and GIS &middot;
-      Structural models of location choice
-    </p>
-  </section>
 
   <!-- ════ RESEARCH ════ -->
   <section id="papers" class="reveal">
@@ -544,37 +490,30 @@
           Revenue accounting confined within state lines is therefore likely to understate the cost
           of a decision to legalize.
         </p>
-        <div class="tags">
-          <span class="tag">cannabis legalization</span>
-          <span class="tag">cross-border enforcement spillovers</span>
-          <span class="tag">fiscal externality</span>
-          <span class="tag">property offenses</span>
-          <span class="tag">difference-in-differences</span>
-          <span class="tag">NIBRS</span>
-        </div>
-        <div class="jel">JEL: H23, H73, H77, I18, K42, R12</div>
       </div></div>
     </div>
 
-    <div class="paper">
+    <div class="wip-head">Work in progress</div>
+
+    <div class="paper wip">
       <div class="paper-title">
         Place-Based College Admission and the Geography of Graduates: Evidence from China
       </div>
     </div>
 
-    <div class="paper">
+    <div class="paper wip">
       <div class="paper-title">
         Big Fish, Small Pond, Far Away: High School Rank and Adult Migration
       </div>
     </div>
 
-    <div class="paper">
+    <div class="paper wip">
       <div class="paper-title">
         Admission Policy and the Spatial Allocation of Talent: A Dynamic Model of College and Location Choice
       </div>
     </div>
 
-    <div class="paper">
+    <div class="paper wip">
       <div class="paper-title">
         Disappearing First Rungs: Generative AI, Entry-Level Jobs, and the Geography of Career Ladders
       </div>
@@ -590,63 +529,13 @@
       <div class="row-sub">University of Nebraska&ndash;Lincoln</div>
     </div>
     <div class="row">
-      <div class="row-main">MA in Economics (en route), 2028 (expected)</div>
-      <div class="row-sub">University of Nebraska&ndash;Lincoln</div>
-    </div>
-    <div class="row">
-      <div class="row-main">MA in Economics, Data, and Policy, 2026</div>
-      <div class="row-sub">Central European University</div>
-    </div>
-    <div class="row">
       <div class="row-main">BA in Economics, 2024</div>
       <div class="row-sub">University of Macau</div>
     </div>
   </section>
 
-  <!-- ════ EXPERIENCE ════ -->
-  <section id="experience" class="reveal">
-    <div class="section-head"><h2>Experience</h2><span class="line"></span></div>
 
-    <div class="row">
-      <div class="row-main">Teaching Assistant, Graduate Workshops on Causal Inference and Research Methods, Summer 2025</div>
-      <div class="row-sub">Hong Kong Metropolitan University</div>
-    </div>
-    <div class="row">
-      <div class="row-main">Teaching Assistant, Introductory R Programming, Spring 2024</div>
-      <div class="row-sub">Lui Che Woo College, University of Macau</div>
-    </div>
-    <div class="row">
-      <div class="row-main">Research Assistant, Faculty of Social Sciences, 2023&ndash;2024</div>
-      <div class="row-sub">University of Macau</div>
-    </div>
-  </section>
 
-  <!-- ════ AWARDS ════ -->
-  <section id="awards" class="reveal">
-    <div class="section-head"><h2>Awards &amp; Fellowships</h2><span class="line"></span></div>
-
-    <div class="row">
-      <div class="row-main">Carpenter Fellowship, 2026</div>
-      <div class="row-sub">College of Business, University of Nebraska&ndash;Lincoln</div>
-    </div>
-    <div class="row">
-      <div class="row-main">Graduate Research Assistantship, 2026&ndash;2027</div>
-      <div class="row-sub">Department of Economics, University of Nebraska&ndash;Lincoln</div>
-    </div>
-    <div class="row">
-      <div class="row-main">Dean&rsquo;s Honour List (top 10%), Spring 2023 and Spring 2024</div>
-      <div class="row-sub">Faculty of Social Sciences, University of Macau</div>
-    </div>
-  </section>
-
-  <!-- ════ SKILLS ════ -->
-  <section id="skills" class="reveal">
-    <div class="section-head"><h2>Skills</h2><span class="line"></span></div>
-    <div class="misc">
-      <b>Programming:</b> R, Stata, Python, Excel, LaTeX, ArcGIS<br>
-      <b>Languages:</b> Mandarin (native), English (fluent)
-    </div>
-  </section>
 
   <!-- ════ FOOTER ════ -->
   <footer>

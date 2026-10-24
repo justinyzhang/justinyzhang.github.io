@@ -1,0 +1,84 @@
+% Curriculum Vitae — Yaotian (Justin) Zhang
+% Compile with: pdflatex cv.tex
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[margin=0.9in,top=0.75in,bottom=0.75in]{geometry}
+\usepackage{mathptmx}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage[hidelinks]{hyperref}
+\usepackage[letterspace=60]{microtype}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+% Section headings: letter-spaced small caps with a rule beneath
+\titleformat{\section}{\normalsize\scshape\lsstyle}{}{0pt}{}[\vspace{-9pt}\rule{\textwidth}{0.4pt}]
+\titlespacing*{\section}{0pt}{9pt}{2pt}
+
+% Two-column line: left text, right-aligned date/place
+\newcommand{\entry}[2]{\noindent\begin{tabularx}{\textwidth}{@{}X@{\hspace{1em}}r@{}}#1 & #2\end{tabularx}\par}
+
+\begin{document}
+
+\begin{center}
+  {\Large\scshape\textls*[120]{Yaotian (Justin) Zhang}}\\[4pt]
+  Department of Economics, University of Nebraska--Lincoln, Lincoln, NE 68588, USA\\
+  +1 (402) 610-2826 \,|\, \href{mailto:jzhang113@huskers.unl.edu}{jzhang113@huskers.unl.edu}
+  \,|\, \href{https://justinyzhang.github.io}{justinyzhang.github.io}
+  \,|\, \href{https://github.com/justinyzhang}{github.com/justinyzhang}
+\end{center}
+
+\section{Education}
+\entry{\textbf{University of Nebraska--Lincoln}}{Lincoln, NE, USA}
+\entry{Ph.D. in Economics (STEM-designated)}{expected 2031}
+\entry{\textbf{University of Macau}}{Macau, China}
+\entry{B.A. in Economics}{2024}
+
+\section{Research Interests}
+Labor Economics, Public Economics, Urban Economics, Economics of Education
+
+\section{Research}
+\textbf{Green Borders: Cross-Border Enforcement Spillovers from Cannabis Legalization}\\
+\textbf{Place-Based College Admission and the Geography of Graduates: Evidence from China}\\
+\textbf{Big Fish, Small Pond, Far Away: High School Rank and Adult Migration}\\
+\textbf{Admission Policy and the Spatial Allocation of Talent: A Dynamic Model of College and Location Choice}\\
+\textbf{Disappearing First Rungs: Generative AI, Entry-Level Jobs, and the Geography of Career Ladders}
+
+\section{Research Experience}
+\entry{\textbf{Bureau of Business Research, University of Nebraska--Lincoln}}{2026--present}
+Graduate Research Assistant to Eric Thompson
+\begin{itemize}[leftmargin=1.2em,itemsep=0pt,topsep=3pt]
+  \item Measure skills gaps and education--occupation mismatch across Nebraska labor markets using ACS microdata.
+\end{itemize}
+\vspace{3pt}
+\entry{\textbf{Faculty of Social Sciences, University of Macau}}{2023--2024}
+Research Assistant
+\begin{itemize}[leftmargin=1.2em,itemsep=0pt,topsep=3pt]
+  \item Collected and cleaned data on online political content; replicated machine learning workflows in R.
+\end{itemize}
+
+\section{Teaching Experience}
+\entry{\textbf{Teaching Assistant, Graduate Workshops on Causal Inference and Research Methods}}{Summer 2025}
+Hong Kong Metropolitan University\par
+\vspace{3pt}
+\entry{\textbf{Teaching Assistant, Introductory R Programming}}{Spring 2024}
+Lui Che Woo College, University of Macau
+
+\section{Fellowships and Awards}
+\entry{Carpenter Fellowship, College of Business, University of Nebraska--Lincoln}{2026}
+\entry{Graduate Research Assistantship, Department of Economics, University of Nebraska--Lincoln}{2026--2027}
+\entry{Dean's Honour List (top 10\%), Faculty of Social Sciences, University of Macau}{2023, 2024}
+
+\section{Skills}
+\textit{Programming:} R, Stata, Python, LaTeX, ArcGIS\\
+\textit{Languages:} Mandarin Chinese (native), English (fluent)
+
+\section{References}
+Available upon request.
+
+\end{document}
