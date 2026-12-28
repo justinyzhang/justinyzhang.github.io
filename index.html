@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Yaotian (Justin) Zhang</title>
+  <title>Justin Yaotian Zhang</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%237c1c1c'/><text x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='32' font-weight='600' fill='%23fcfbf9'>JZ</text></svg>">
 
   <!-- ── SEO & Social ── -->
-  <meta name="description" content="Yaotian (Justin) Zhang, PhD student in Economics at the University of Nebraska–Lincoln. Research on how people respond to failure in high-stakes competitions, why some try again, and how admission policies shape these choices.">
-  <meta name="author" content="Yaotian Zhang">
+  <meta name="description" content="Justin Yaotian Zhang, PhD student in Economics at the University of Nebraska–Lincoln. Research on how people respond to failure in high-stakes competitions, why some try again, and how admission policies shape these choices.">
+  <meta name="author" content="Justin Yaotian Zhang">
   <meta name="theme-color" content="#fcfbf9" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#13151a" media="(prefers-color-scheme: dark)">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Yaotian (Justin) Zhang | Economics">
+  <meta property="og:title" content="Justin Yaotian Zhang | Economics">
   <meta property="og:description" content="PhD student in Economics at the University of Nebraska–Lincoln. Labor Economics, Economics of Education, Public Economics.">
   <meta property="og:image" content="Portrait.jpg">
   <meta property="og:url" content="https://justinyzhang.github.io/">
@@ -373,14 +373,6 @@
     footer a { color: var(--text-light); }
     footer a:hover { color: var(--accent); }
 
-    /* ── Reveal animation ── */
-    .reveal {
-      opacity: 0;
-      transform: translateY(14px);
-      transition: opacity 0.6s ease, transform 0.6s cubic-bezier(.2,.7,.2,1);
-    }
-    .reveal.in { opacity: 1; transform: none; }
-
     /* ── Responsive ── */
     @media (max-width: 600px) {
       body { font-size: 15.5px; }
@@ -393,7 +385,6 @@
 
     @media (prefers-reduced-motion: reduce) {
       * { scroll-behavior: auto !important; transition: none !important; animation: none !important; }
-      .reveal { opacity: 1; transform: none; }
     }
   </style>
 </head>
@@ -402,7 +393,7 @@
   <!-- ════ TOP BAR ════ -->
   <div class="topbar" id="top">
     <div class="topbar-inner">
-      <a class="brand" href="#top" onclick="scrollTop(event)">Yaotian (Justin) Zhang</a>
+      <a class="brand" href="#top" onclick="scrollTop(event)">Justin Yaotian Zhang</a>
       <nav class="nav" aria-label="Section navigation">
         <a href="#about">About</a>
         <a href="#papers">Research</a>
@@ -419,10 +410,10 @@
   <header>
     <div class="header-grid">
       <div class="photo">
-        <img src="Portrait.jpg" alt="Portrait of Yaotian Zhang" loading="lazy" width="158" height="200">
+        <img src="Portrait.jpg" alt="Portrait of Justin Yaotian Zhang" loading="lazy" width="158" height="200">
       </div>
       <div class="header-info">
-        <h1>Yaotian&nbsp;(Justin)&nbsp;Zhang</h1>
+        <h1>Justin&nbsp;Yaotian&nbsp;Zhang</h1>
         <div class="subtitle">
           PhD Student in Economics<br>
           University of Nebraska&ndash;Lincoln
@@ -444,15 +435,15 @@
   <hr class="rule">
 
   <!-- ════ BIO ════ -->
-  <section id="about" class="reveal">
+  <section id="about">
     <p class="bio">
       I am a PhD student in Economics at the University of Nebraska&ndash;Lincoln,
       working in <strong>labor economics and the economics of education</strong>.
       My research studies how people respond to failure in high-stakes competitions: how they
       interpret a disappointing result, whether they try again, and how admission policies shape
-      these choices for disadvantaged students. Current projects use administrative records from
-      China&rsquo;s college entrance examination, combining quasi-experimental designs with
-      structural models of learning about ability and the decision to retake.
+      these choices for disadvantaged students. Ongoing work examines these questions in the
+      context of China&rsquo;s college entrance examination, drawing on quasi-experimental methods
+      and models of learning about ability.
     </p>
     <p class="bio" style="margin-top:14px">
       <b style="font-weight:500">Fields:</b>
@@ -462,13 +453,14 @@
 
 
   <!-- ════ RESEARCH ════ -->
-  <section id="papers" class="reveal">
+  <section id="papers">
     <div class="section-head"><h2>Research</h2><span class="line"></span></div>
 
     <div class="paper">
       <div class="paper-title">
         Green Borders: Cross-Border Enforcement Spillovers from Cannabis Legalization
       </div>
+      <div class="paper-meta">Working paper, September 2026</div>
       <div class="paper-actions">
         <a href="Zhang_working_paper.pdf" target="_blank" rel="noopener">[PDF]</a>
         <button class="abstract-btn" type="button" aria-expanded="false" onclick="toggle(this)">[Abstract]</button>
@@ -482,8 +474,9 @@
           Iowa counties, I compare counties connected to Illinois by a highway bridge with counties
           in the state&rsquo;s interior. Bridge counties recorded more drug offenses after the market
           opened, and their trends show no divergence beforehand. The larger response appears in
-          property offenses, a category the legalizing statute does not govern, and it attenuates
-          with distance from the Illinois population. Violent offenses move in the same direction but
+          property offenses, a category the legalizing statute does not govern. The drug response
+          attenuates with distance from the Illinois population, whereas the property response is
+          more spatially diffuse. Violent offenses move in the same direction but
           are imprecisely estimated. The industrial composition of the border counties offers a
           competing explanation for the property result, so its mechanism remains an open question.
           Revenue accounting confined within state lines is therefore likely to understate the cost
@@ -508,7 +501,7 @@
   </section>
 
   <!-- ════ EDUCATION ════ -->
-  <section id="education" class="reveal">
+  <section id="education">
     <div class="section-head"><h2>Education</h2><span class="line"></span></div>
 
     <div class="row">
@@ -530,7 +523,7 @@
 
   <!-- ════ FOOTER ════ -->
   <footer>
-    <span>&copy; 2026 Yaotian Zhang</span>
+    <span>&copy; 2026 Justin Yaotian Zhang</span>
   </footer>
 
 </div>
@@ -566,18 +559,6 @@
       localStorage.setItem('theme', next);
       apply(next);
     });
-  })();
-
-  // ── Scroll reveal ──
-  (function () {
-    if (!('IntersectionObserver' in window)) {
-      document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
-      return;
-    }
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
   })();
 
   // ── Sticky-bar brand + scrollspy ──
